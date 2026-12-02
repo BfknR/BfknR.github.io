@@ -44,9 +44,10 @@ media:
   - type: image
     src: /assets/img/projects/backrooms-contention-program/bcp-store-asset-004.png
     caption: "Store Asset 4"
-# TODO: add GitHub repo link if public
 links:
   - label: "Google Play"
     url: "https://play.google.com/store/apps/details?id=dev.ajproductions.backroomscontentionprogram"
+  - label: "GitHub"
+    url: "https://github.com/BfknR/Backrooms-Contention"
 order: 1
 ---
