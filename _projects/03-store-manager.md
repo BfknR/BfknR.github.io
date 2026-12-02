@@ -40,7 +40,10 @@ media:
     src: /assets/img/projects/store-manager/03-calendar.jpg
     caption: "Store events calendar"
     portrait: true
-# Repo (github.com/BfknR/store_manager) is private; add a link here if it goes public.
-links: []
+links:
+  - label: "Live demo (guest, store code DEMO)"
+    url: "https://storemanager.ajproductions.dev"
+  - label: "GitHub"
+    url: "https://github.com/BfknR/store_manager"
 order: 3
 ---
