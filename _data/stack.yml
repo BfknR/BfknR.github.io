@@ -1,0 +1,11 @@
+- group: "Languages"
+  items: ["C#", "TypeScript", "Dart", "C++"]
+
+- group: "Backend & services"
+  items: ["ASP.NET Core", "PlayFab", "Firebase"]
+
+- group: "Apps & engines"
+  items: ["Unity", "Flutter"]
+
+- group: "Tools"
+  items: ["Git", "Claude Code", "Jira", "Android Studio"]

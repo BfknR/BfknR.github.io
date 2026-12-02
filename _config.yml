@@ -1,0 +1,25 @@
+title: "Adrián Jaime Pastor · Software Engineer (C# / .NET)"
+description: "Adrián Jaime Pastor, Software Engineer (C# / .NET) in Barcelona, open to relocation. Backend, mobile apps and real-time client-server systems."
+url: "https://ajproductions.dev"
+
+permalink: /blog/:year/:month/:day/:title/
+
+collections:
+  companies:
+    output: false
+    sort_by: order
+  projects:
+    output: false
+    sort_by: order
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  # Blog hidden: files kept, not rendered. Remove these two lines to bring it back.
+  - blog
+  - _posts
+  - README.md
+  - Gemfile
+  - Gemfile.lock

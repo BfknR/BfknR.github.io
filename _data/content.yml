@@ -1,0 +1,41 @@
+nav:
+  logo: "Adrián Jaime Pastor"
+  cta: "Get in touch"
+
+hero:
+  label: ""
+  title: "Adrián Jaime Pastor"
+  headline: "Software Engineer · C# / .NET"
+  subtitle: "Backend, mobile apps and real-time client-server systems · Barcelona · Open to relocation"
+  roles:
+    - "C# / .NET"
+    - "Backend services"
+    - "Mobile apps"
+    - "Client-server systems"
+  cta_work: "See my work"
+  cta_cv: "Download CV"
+
+about:
+  label: "About"
+  heading: "Building software<br>that ships."
+  paragraphs:
+  - "7 years writing C#. I designed the client-server data flow for a live mobile product on PlayFab, led a team of 10, wrote production TypeScript for a municipal energy-monitoring web platform, and ship apps with Unity and Flutter. Now focused on backend services with ASP.NET Core."
+blog:
+  label: "Blog"
+  heading: "Thoughts &<br>dispatches"
+  subtitle: "Originally published on LinkedIn — readable here."
+
+contact:
+  label: "Contact"
+  heading: "Let's work<br>together."
+  description: "Open to full-time software engineering roles (C# / .NET). Based in Barcelona, open to relocation. Let's talk."
+  email: "adrian.jaime@ajproductions.dev"
+  linkedin_url: "https://www.linkedin.com/in/adrian-jaime-pastor/"
+  linkedin_label: "LinkedIn — Connect with me"
+  github_url: "https://github.com/BfknR"
+  github_label: "GitHub — BfknR"
+  submit_label: "Send message →"
+
+footer:
+  logo: "Adrián Jaime Pastor"
+  copy: "© 2026 AJProductions. Based in Barcelona."
